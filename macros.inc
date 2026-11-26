@@ -1,0 +1,14 @@
+%define SYS_READ   0
+%define SYS_WRITE  1
+%define SYS_OPEN   2
+%define SYS_CLOSE  3
+%define SYS_MMAP   9
+%define SYS_EXIT   60
+%define O_RDONLY   0
+%define PROT_READ  1
+%define MAP_PRIV   2
+%define IMAGE_DOS_SIGNATURE 0x5A4D
+%define IMAGE_NT_SIGNATURE  0x00004550
+%define DIR_EXPORT 0
+%define DIR_IMPORT 1
+%define DIR_RELOC  5
