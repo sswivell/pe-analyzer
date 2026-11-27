@@ -1,2 +1,6 @@
 *.o
 pe-analyzer
+build/
+pe-analyzer_bin
+__pycache__/
+*.pyc
